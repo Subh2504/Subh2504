@@ -29,7 +29,7 @@ entrepreneurship and building meaningful digital products.
 
 ## 02 — Featured Projects
 
-<p align="center"><b>Four products. One vision — building technology that solves real problems.</b></p>
+<p align="center"><b>Five projects. One vision — building technology that solves real problems.</b></p>
 <p align="center">Explore the source, discover features, or launch an available live demo.</p>
 
 <table>
@@ -93,6 +93,19 @@ entrepreneurship and building meaningful digital products.
 <a href="https://subh2504.github.io/meridian-erp/"><img src="https://img.shields.io/badge/Live%20demo-51468B?style=for-the-badge" alt="Live demo" /></a>
 
 </p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="left">
+<a href="https://github.com/subhradeepMaji/System-Monitor-Tool"><img src="https://img.shields.io/badge/SYSTEMS%20PROGRAMMING-28566B?style=for-the-badge" alt="SYSTEMS PROGRAMMING" /></a>
+<h3><a href="https://github.com/subhradeepMaji/System-Monitor-Tool">System Monitor Tool</a> · Collaborator</h3>
+<p>Track CPU and memory usage for active processes in the Linux terminal.</p>
+<p><img src="https://skillicons.dev/icons?i=cpp,linux" height="32" alt="C++ and Linux" /></p>
+<details>
+<summary><b>Explore features</b></summary>
+<p>Automatic refresh · Sort by CPU or memory usage · Terminate processes by ID</p>
+</details>
+<p><a href="https://github.com/subhradeepMaji/System-Monitor-Tool"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a></p>
 </td>
 </tr>
 </table>
