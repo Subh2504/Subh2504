@@ -90,6 +90,7 @@ entrepreneurship and building meaningful digital products.
 </details>
 <p>
 <a href="https://github.com/Subh2504/meridian-erp"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+<a href="https://subh2504.github.io/meridian-erp/"><img src="https://img.shields.io/badge/Live%20demo-51468B?style=for-the-badge" alt="Live demo" /></a>
 
 </p>
 </td>
