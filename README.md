@@ -31,18 +31,35 @@ entrepreneurship and building meaningful digital products.
 
 ### [BillNexa](https://github.com/Subh2504/BillNexa)
 
-A modern billing and GST management software designed
-to simplify business operations.
+Business billing and invoicing software with GST calculations, inventory management and expense tracking.
 
-**Technology:** React, TypeScript
+**Technology:** React, TypeScript, Express, PostgreSQL / PGlite
 
 **Status:** In Development
 
-### [House Listing Platform](https://github.com/Subh2504/house-listing-mern)
+### [HouseConnect](https://github.com/Subh2504/house-listing-mern)
 
-A full-stack real estate listing platform.
+A full-stack real estate platform for discovering, filtering and managing property listings.
 
-**Technology:** MERN Stack
+**Technology:** React, Node.js, Express, Tailwind CSS
+
+[Live demo](https://house-listing-mern.vercel.app/) · [Source code](https://github.com/Subh2504/house-listing-mern)
+
+### [CredWise](https://github.com/Subh2504/CredWise)
+
+A personal finance prototype for credit card repayment planning, interest and GST estimates, EMI comparisons and repayment schedules.
+
+**Technology:** React, TypeScript, Emotion, Vite
+
+[Live demo](https://subh2504.github.io/CredWise/) · [Source code](https://github.com/Subh2504/CredWise)
+
+### [Meridian ERP](https://github.com/Subh2504/meridian-erp)
+
+An enterprise operations prototype featuring finance, inventory, sales, procurement, HR and business analytics, tailored to Indian business workflows.
+
+**Technology:** React, Vite, Tailwind CSS, Lucide, Recharts
+
+[Source code](https://github.com/Subh2504/meridian-erp)
 
 ---
 
