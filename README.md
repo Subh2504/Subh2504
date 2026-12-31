@@ -134,11 +134,18 @@ Deliver with precision."*
 
 ---
 
-## 06 — Connect With Me
+## 06 — Contact Me
 
 <div align="center">
 
+**Let's build something meaningful together.**
+
+Open to professional opportunities, collaborations and product discussions.
+
+[![Email Me](https://img.shields.io/badge/Email%20Me-0D9488?style=for-the-badge&logo=gmail&logoColor=white)](mailto:majisubhradeep1@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Subh2504-181717?style=for-the-badge&logo=github)](https://github.com/Subh2504)
+
+[majisubhradeep1@gmail.com](mailto:majisubhradeep1@gmail.com)
 
 </div>
 
