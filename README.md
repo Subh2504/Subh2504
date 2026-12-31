@@ -29,37 +29,73 @@ entrepreneurship and building meaningful digital products.
 
 ## 02 — Featured Projects
 
-### [BillNexa](https://github.com/Subh2504/BillNexa)
+<p align="center"><b>Four products. One vision — building technology that solves real problems.</b></p>
+<p align="center">Explore the source, discover features, or launch an available live demo.</p>
 
-Business billing and invoicing software with GST calculations, inventory management and expense tracking.
+<table>
+<tr>
+<td width="50%" valign="top" align="left">
+<a href="https://github.com/Subh2504/house-listing-mern"><img src="https://img.shields.io/badge/REAL%20ESTATE-0B3536?style=for-the-badge" alt="REAL ESTATE" /></a>
+<h3><a href="https://github.com/Subh2504/house-listing-mern">HouseConnect</a></h3>
+<p>Discover, filter and manage residential property listings.</p>
+<p><img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind" height="32" alt="react, nodejs, express, tailwind" /></p>
+<details>
+<summary><b>Explore features</b></summary>
+<p>Property search · Account authentication · Listing management</p>
+</details>
+<p>
+<a href="https://github.com/Subh2504/house-listing-mern"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+<a href="https://house-listing-mern.vercel.app/"><img src="https://img.shields.io/badge/Live%20demo-0B3536?style=for-the-badge" alt="Live demo" /></a>
+</p>
+</td>
+<td width="50%" valign="top" align="left">
+<a href="https://github.com/Subh2504/BillNexa"><img src="https://img.shields.io/badge/BUSINESS%20SOFTWARE-234B70?style=for-the-badge" alt="BUSINESS SOFTWARE" /></a>
+<h3><a href="https://github.com/Subh2504/BillNexa">BillNexa</a></h3>
+<p>Billing and invoicing tools for everyday business operations.</p>
+<p><img src="https://skillicons.dev/icons?i=react,ts,express,postgres" height="32" alt="react, ts, express, postgres" /></p>
+<details>
+<summary><b>Explore features</b></summary>
+<p>GST calculations · Inventory · Expenses</p>
+</details>
+<p>
+<a href="https://github.com/Subh2504/BillNexa"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
-**Technology:** React, TypeScript, Express, PostgreSQL / PGlite
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left">
+<a href="https://github.com/Subh2504/CredWise"><img src="https://img.shields.io/badge/FINTECH%20PROTOTYPE-38634D?style=for-the-badge" alt="FINTECH PROTOTYPE" /></a>
+<h3><a href="https://github.com/Subh2504/CredWise">CredWise</a></h3>
+<p>Plan credit card repayments and compare financing scenarios.</p>
+<p><img src="https://skillicons.dev/icons?i=react,ts,vite" height="32" alt="react, ts, vite" /></p>
+<details>
+<summary><b>Explore features</b></summary>
+<p>Interest estimates · EMI comparison · PDF schedules</p>
+</details>
+<p>
+<a href="https://github.com/Subh2504/CredWise"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+<a href="https://subh2504.github.io/CredWise/"><img src="https://img.shields.io/badge/Live%20demo-38634D?style=for-the-badge" alt="Live demo" /></a>
+</p>
+</td>
+<td width="50%" valign="top" align="left">
+<a href="https://github.com/Subh2504/meridian-erp"><img src="https://img.shields.io/badge/ENTERPRISE%20PROTOTYPE-51468B?style=for-the-badge" alt="ENTERPRISE PROTOTYPE" /></a>
+<h3><a href="https://github.com/Subh2504/meridian-erp">Meridian ERP</a></h3>
+<p>An integrated operations suite for Indian business workflows.</p>
+<p><img src="https://skillicons.dev/icons?i=react,vite,tailwind" height="32" alt="react, vite, tailwind" /></p>
+<details>
+<summary><b>Explore features</b></summary>
+<p>Finance · Inventory · CRM · HR · Analytics</p>
+</details>
+<p>
+<a href="https://github.com/Subh2504/meridian-erp"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
-**Status:** In Development
+</p>
+</td>
+</tr>
+</table>
 
-### [HouseConnect](https://github.com/Subh2504/house-listing-mern)
-
-A full-stack real estate platform for discovering, filtering and managing property listings.
-
-**Technology:** React, Node.js, Express, Tailwind CSS
-
-[Live demo](https://house-listing-mern.vercel.app/) · [Source code](https://github.com/Subh2504/house-listing-mern)
-
-### [CredWise](https://github.com/Subh2504/CredWise)
-
-A personal finance prototype for credit card repayment planning, interest and GST estimates, EMI comparisons and repayment schedules.
-
-**Technology:** React, TypeScript, Emotion, Vite
-
-[Live demo](https://subh2504.github.io/CredWise/) · [Source code](https://github.com/Subh2504/CredWise)
-
-### [Meridian ERP](https://github.com/Subh2504/meridian-erp)
-
-An enterprise operations prototype featuring finance, inventory, sales, procurement, HR and business analytics, tailored to Indian business workflows.
-
-**Technology:** React, Vite, Tailwind CSS, Lucide, Recharts
-
-[Source code](https://github.com/Subh2504/meridian-erp)
+<p align="center"><a href="https://github.com/Subh2504?tab=repositories"><img src="https://img.shields.io/badge/Explore%20all%20repositories-0D9488?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" /></a></p>
 
 ---
 
